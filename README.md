@@ -48,7 +48,7 @@ Completed **MERN Stack Certification – Code99 Academy**.
 ## 📬 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/abishake2002viswalingam">
+  <a href="https://www.linkedin.com/in/abishake11/">
     <img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="akviswalingam2002@gmail.com">
